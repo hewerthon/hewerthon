@@ -11,7 +11,7 @@
 
 ## 📊 Em números
 
-| 14+ | 9 | 7 | 100% |
+| 16+ | 9 | 7 | 100% |
 |:---:|:---:|:---:|:---:|
 | Anos em Qualidade | Empresas / Clientes | Frameworks de Automação | Projetos com CI/CD |
 
@@ -55,6 +55,15 @@ Framework E2E em **WebdriverIO + Jest + TypeScript** em Android e iOS, com integ
 Automação E2E em **Playwright + TypeScript** com abordagem BDD e integração CircleCI para garantir confiança numa plataforma financeira crítica de trade.
 
 `Playwright` `TypeScript` `CircleCI` `BDD`
+
+### 🟦 Moey - Grupo Credito Agricola · Banking app:** framework E2E em Python + Pytest + Appium para Android e iOS produto bancário regulado.
+- Integração com Azure DevOps Test Plan, Pipeline, Boards dentro de Scrum quinzenal.
+- Adoção de BDD e Selenium para cobertura web complementar à esteira mobile.
+- 50 hours everday running test cases in 8 pipelines 4 to android adn 4 to iOS, best results appoint the bugs in flows
+
+ `Pytest, Appium, Android, iOS, Android SDK, iOS SDK, Pandas, Azure Pipeline`
+
+* Kill App Center after success of the project *
 
 ---
 
