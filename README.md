@@ -69,7 +69,7 @@ Automação E2E em **Playwright + TypeScript** com abordagem BDD e integração 
 
 ## 📌 Trajetória Profissional
 
-### 🔹 Senior QA Automation Engineer ·
+### 🔹 Senior QA Automation Engineer · CI&T
 
 - **Itaú · Open Finance:** framework E2E em Robot Framework + Appium para Android e iOS integrado ao CI/CD, com **práticas AI First** para acelerar criação de cenários e diagnóstico de falhas.
 - **Porto Seguro · Squad Purchase:** automação de backend em Robot Framework com Jenkins e AWS Lambda.
